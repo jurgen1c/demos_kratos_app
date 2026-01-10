@@ -43,7 +43,7 @@ gem "image_processing", "~> 1.2"
 gem "devise"
 gem "pundit"
 gem "pagy", "~> 43.2" # Omit the patch segment to avoid breaking changes
-gem "friendly_id", "~> 5.4.0"
+gem "friendly_id", "~> 5.6.0"
 gem "view_component", "~> 3.0"
 
 group :development, :test do
