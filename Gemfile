@@ -44,7 +44,7 @@ gem "devise"
 gem "pundit"
 gem "pagy", "~> 43.2" # Omit the patch segment to avoid breaking changes
 gem "friendly_id", "~> 5.4.0"
-gem "view_component", "~> 3.0"
+gem "view_component", "~> 4.2"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
