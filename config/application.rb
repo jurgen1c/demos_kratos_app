@@ -37,6 +37,19 @@ module DemosKratosApp
     # config.eager_load_paths << Rails.root.join("extras")
 
     # Don't generate system test files.
-    config.generators.system_tests = nil
+    # config.generators.system_tests = nil
+    config.generators do |g|
+      g.test_framework :rspec,
+                       fixtures: true,
+                       view_specs: false,
+                       helper_specs: false,
+                       routing_specs: true,
+                       controller_specs: false,
+                       request_specs: true
+      g.fixture_replacement :factory_bot, dir: "spec/factories"
+      g.factory_bot suffix: "factory"
+      g.systems_tests = nil
+      g.orm :active_record, primary_key_type: :uuid
+    end
   end
 end
